@@ -108,3 +108,23 @@ userInput.addEventListener("keydown", function(event) {
     }
 
 });
+
+const newChatBtn = document.querySelector(".new-chat");
+
+newChatBtn.addEventListener("click", function() {
+
+    // Clear all chat messages
+    chatMessages.innerHTML = "";
+
+    // Clear input field
+    userInput.value = "";
+
+    // Reset selected mood
+    selectedMood = "neutral";
+
+    // Remove active class from all mood buttons
+    moodButtons.forEach(function(button) {
+        button.classList.remove("active");
+    });
+
+});
