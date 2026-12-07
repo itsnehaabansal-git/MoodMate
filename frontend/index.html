@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodMate | Your Safe Space</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">moodmate<span>.</span></h2>
+
+            <button class="new-chat">+ New Chat</button>
+
+            <div class="sidebar-bottom">
+                <p>Your little safe space.</p>
+            </div>
+        </aside>
+
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+
+            <header class="top-bar">
+                <p>Your personal AI companion</p>
+                <div class="status">● Online</div>
+            </header>
+
+
+            <section class="welcome-section">
+
+                <div class="welcome-icon">✿</div>
+
+                <h1>Hey, I'm MoodMate.</h1>
+
+                <p>
+                    A little space to pause, breathe,
+                    and talk about whatever is on your mind.
+                </p>
+
+                <h3>How are you feeling today?</h3>
+
+                <div class="mood-options">
+                    <button class="mood-btn" data-mood="happy">😊 Happy</button>
+                    <button class="mood-btn" data-mood="sad">🌧️ Sad</button>
+                    <button class="mood-btn" data-mood="anxious">🫧 Anxious</button>
+                    <button class="mood-btn" data-mood="angry">😤 Angry</button>
+                    <button class="mood-btn" data-mood="neutral">🌿 Neutral</button>
+                </div>
+
+            </section>
+
+
+            <section class="chat-messages" id="chatMessages">
+            </section>
+
+
+            <footer class="chat-input-area">
+
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Tell me what's on your mind..."
+                >
+
+                <button id="sendBtn">Send ↑</button>
+
+            </footer>
+
+            <p class="footer-note">
+                A gentle reminder: your feelings are always valid.
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
